@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | Jordan Cleo Argrett</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Jordan Cleo Argrett</h1>
+
+  <nav class="tabs">
+    {% for tab in site.data.tabs %}
+    <a href="{{ tab.url }}" {% if page.url == tab.url %}class="active"{% endif %}>{{ tab.name | escape }}</a>
+    {% endfor %}
+  </nav>
+
+  <main>
+    <h2>{{ page.title | escape }}</h2>
+    {{ content }}
+  </main>
+</body>
+</html>
