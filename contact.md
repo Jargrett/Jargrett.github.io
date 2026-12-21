@@ -9,7 +9,7 @@ I am always excited to connect over mutual interests and share ideas, whether ab
 
 **Ceramics and photography:** [jordancleoclay@gmail.com](mailto:jordancleoclay@gmail.com)
 
-[Download my CV](/files/argrett-cv.pdf){: .button}
+[Download my CV](/files/Argrett_CV_Web.pdf){: .button}
 
 ### Elsewhere
 
