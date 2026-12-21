@@ -1,0 +1,55 @@
+/* The desk */
+body {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  background: #4a4640;
+  color: #2a2a28;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #f3f0ec;
+  font-weight: normal;
+}
+
+/* The tabs */
+.tabs {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.tabs a {
+  flex: auto;
+  padding: 8px 4px;
+  background: #d5c8b8;
+  color: #2a2a28;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 9px 9px 0 0;
+}
+
+.tabs a.active {
+  padding: 14px 4px;
+  background: #f3f0ec;
+}
+
+/* The sheet of paper */
+main {
+  min-height: 400px;
+  padding: 32px;
+  background: #f3f0ec;
+}
+
+/* Smaller tabs on phones */
+@media (max-width: 600px) {
+  .tabs {
+    gap: 2px;
+  }
+  .tabs a {
+    font-size: 12px;
+  }
+}
