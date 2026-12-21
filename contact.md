@@ -3,7 +3,7 @@ layout: default
 title: Contact
 ---
 
-I am always excited to connect over mutual interests and share ideas, whether about research, collaboration, outreach, or clay.
+If Please feel free....
 
 **Research:** [EcoSymbiont@proton.me](mailto:EcoSymbiont@proton.me)
 
