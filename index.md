@@ -3,7 +3,7 @@ layout: default
 title: About Me
 ---
 
-<img class="portrait" src="/website_images/portrait.jpg" alt="Portrait of Jordan Argrett">
+<img class="portrait" src="/Website_Images/portrait.jpg" alt="Portrait of Jordan Argrett">
 
 I am a plant and microbial ecologist with a particular interest in symbiosis. I recently completed my Ph.D. at the University of Georgia's Odum School of Ecology, advised by [Dr. Nina Wurzburger](https://www.wurzburger-lab.org) and [Dr. Anny Chung](https://research.franklin.uga.edu/chung/). Broadly, my research is guided by three questions:
 
