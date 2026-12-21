@@ -1,0 +1,10 @@
+- name: About Me
+  url: /
+- name: Research
+  url: /research.html
+- name: Publications
+  url: /publications.html
+- name: Art & Media
+  url: /art.html
+- name: Contact
+  url: /contact.html
