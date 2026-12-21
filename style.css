@@ -44,12 +44,28 @@ main {
   background: #f3f0ec;
 }
 
-/* Smaller tabs on phones */
+/* The portrait on About Me */
+main {
+  display: flow-root;
+}
+
+.portrait {
+  float: right;
+  width: 280px;
+  margin: 0 0 24px 32px;
+}
+
+/* Changes for phones */
 @media (max-width: 600px) {
   .tabs {
     gap: 2px;
   }
   .tabs a {
     font-size: 12px;
+  }
+  .portrait {
+    float: none;
+    width: 100%;
+    margin: 0 0 24px;
   }
 }
