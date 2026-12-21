@@ -11,6 +11,6 @@ I am a plant and microbial ecologist with a particular interest in symbiosis. I 
 2. How do these altered symbioses, in turn, affect the surrounding environment?
 3. How can we use our understanding of these living and non-living interactions to better manage natural systems?
 
-I explore these questions mostly through hemiparasites, partially parasitic plants that photosynthesize but also draw water and nutrients from their neighbors' roots. I focus on the broomrape family (Orobanchaceae), primarily two genera: *Castilleja*, the paintbrushes, and *Agalinis*, the false foxgloves. My dissertation research on *Castilleja* took place in the montane meadows of the Rocky Mountain Biological Laboratory in Colorado.
+I explore these questions mostly through hemiparasites, partially parasitic plants that photosynthesize but also draw water and nutrients from their neighbors' roots. I focus on the broomrape family (Orobanchaceae), primarily two genera: *Castilleja* (Indian paintbrush), and *Agalinis* (False-Foxglove). My dissertation research on *Castilleja* took place in the montane meadows of the Rocky Mountain Biological Laboratory in Colorado.
 
 Beyond science, I am also a potter and photographer. My partner and I make functional ceramics together, and we recently participated in a residency at the Hambidge Center, where filmmaker John Dierre made [a short film about us](https://www.youtube.com/watch?v=vRnSCHPfqhQ). If you are interested, you can learn more about my creative practices on my [Art & Media](/art.html) page.
